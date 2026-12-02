@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian Almirante | Web Developer &amp; Landing Page Specialist</title>
+    <meta name="description" content="High-converting, mobile-first websites and landing pages for local businesses and brands. Fast 48–72h delivery on Fiverr.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold' font-size='16'%3EAA%3C/text%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #070b14;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .bg-dots {
+            background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .surface {
+            background: linear-gradient(155deg, rgba(20, 29, 49, 0.85), rgba(11, 17, 31, 0.95));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 40px -15px rgba(2, 6, 23, 0.85), inset 0 1px 0 0 rgba(255, 255, 255, 0.07);
+        }
+        .surface-hover {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .surface-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(99, 102, 241, 0.5);
+            box-shadow: 0 24px 48px -12px rgba(99, 102, 241, 0.18), inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-dots relative">
+
+    <!-- Ambient Glows -->
+    <div class="pointer-events-none fixed top-[-15%] left-[-10%] w-[500px] h-[500px] rounded-full bg-indigo-600/15 blur-[130px] -z-10"></div>
+    <div class="pointer-events-none fixed bottom-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[140px] -z-10"></div>
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#070b14]/85 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center font-extrabold text-sm text-white shadow-lg shadow-indigo-500/25">AA</span>
+                <span class="font-bold text-lg tracking-tight">Adrian Almirante</span>
+            </a>
+            <div class="hidden sm:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#work" class="hover:text-white transition">Live Demos</a>
+                <a href="#packages" class="hover:text-white transition">Packages</a>
+                <a href="#process" class="hover:text-white transition">Process</a>
+            </div>
+            <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#1dbf73] hover:bg-[#19a463] text-slate-950 font-extrabold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full transition shadow-lg shadow-[#1dbf73]/20">
+                Hire on Fiverr
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm text-slate-300 mb-6">
+            <span class="w-2 h-2 rounded-full bg-[#1dbf73] animate-pulse"></span>
+            Available for new projects · English &amp; Spanish
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.1] max-w-4xl mx-auto">
+            Fast, modern websites built to turn visitors into <span class="bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">paying clients.</span>
+        </h1>
+        <p class="text-base sm:text-xl text-slate-400 max-w-2xl mx-auto mt-6 leading-relaxed">
+            I design and code responsive, high-converting landing pages and local business websites with clean code, fast load times, and built-in lead capture—delivered in 48–72 hours.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3.5 mt-9">
+            <a href="#work" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-8 py-4 rounded-full transition shadow-xl shadow-indigo-600/25">
+                Explore Live Demos
+            </a>
+            <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="surface hover:border-white/25 text-white font-bold px-8 py-4 rounded-full transition">
+                Order on Fiverr (From €59)
+            </a>
+        </div>
+
+        <!-- Mini Stats -->
+        <div class="grid grid-cols-3 gap-4 max-w-2xl mx-auto mt-14 pt-8 border-t border-white/10 text-center">
+            <div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-white">48h</div>
+                <div class="text-xs sm:text-sm text-slate-400 mt-1">Fast turnaround</div>
+            </div>
+            <div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+                <div class="text-xs sm:text-sm text-slate-400 mt-1">Mobile responsive</div>
+            </div>
+            <div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-white">EN / ES</div>
+                <div class="text-xs sm:text-sm text-slate-400 mt-1">Bilingual delivery</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Live Portfolio Projects -->
+    <section id="work" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4 reveal">
+            <div>
+                <span class="text-indigo-400 font-bold text-xs uppercase tracking-widest">Selected Showcase</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">Live Client Demos</h2>
+            </div>
+            <p class="text-slate-400 text-sm max-w-md">Click any project below to test the live responsive site, interactive tools, and mobile layout.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-7">
+
+            <!-- Project 1: Rapid Flow Plumbing -->
+            <article class="surface surface-hover rounded-3xl overflow-hidden flex flex-col justify-between reveal">
+                <div>
+                    <!-- Stylised Browser Preview -->
+                    <div class="h-48 bg-gradient-to-br from-[#0b1730] via-[#132447] to-[#1e1b4b] p-5 flex flex-col justify-between border-b border-white/10 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                            </div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#ff7a1a]/20 text-[#ff7a1a] border border-[#ff7a1a]/30">Lead-Gen &amp; Conversion</span>
+                        </div>
+                        <div class="my-auto">
+                            <div class="inline-flex items-center gap-1.5 text-[11px] text-emerald-400 font-semibold mb-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> 24/7 Emergency Dispatch
+                            </div>
+                            <h4 class="text-xl font-extrabold tracking-tight text-white">RAPID<span class="text-[#ff7a1a]">FLOW</span> PLUMBING</h4>
+                            <p class="text-xs text-slate-400 mt-1">Cost estimator · Postcode checker · WhatsApp quote</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 sm:p-7">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Premium Tier Example</span>
+                            <span class="text-xs text-slate-400">Local Trade</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Rapid Flow Plumbing</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            High-urgency service website featuring an interactive price estimator, Manchester postcode coverage checker, comparison table, SEO schema, and WhatsApp photo-quote integration.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Price Calculator</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">WhatsApp CTA</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Local SEO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-2">
+                    <a href="https://adrianalmdom24-ui.github.io/rapid-flow-plumbing/" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-white text-slate-950 hover:bg-slate-200 font-bold py-3.5 rounded-2xl text-sm transition">
+                        Open Live Demo
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h5"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 2: Umami Ramen House -->
+            <article class="surface surface-hover rounded-3xl overflow-hidden flex flex-col justify-between reveal">
+                <div>
+                    <div class="h-48 bg-gradient-to-br from-[#1c1012] via-[#2b1418] to-[#111827] p-5 flex flex-col justify-between border-b border-white/10 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                            </div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30">Hospitality &amp; Booking</span>
+                        </div>
+                        <div class="my-auto">
+                            <div class="text-[11px] text-amber-300 font-semibold uppercase tracking-wider mb-1">Artisanal Ramen &amp; Izakaya</div>
+                            <h4 class="text-xl font-extrabold tracking-tight text-white">UMAMI RAMEN HOUSE</h4>
+                            <p class="text-xs text-slate-400 mt-1">Interactive menu · Table reservation · Brand storytelling</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 sm:p-7">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Standard Tier Example</span>
+                            <span class="text-xs text-slate-400">Restaurant</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Umami Ramen House</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Atmospheric restaurant experience designed to showcase signature dishes, filterable menu sections, opening hours, and direct table reservations on mobile and desktop.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Menu Showcase</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Table Booking</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Editorial UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-2">
+                    <a href="https://adrianalmdom24-ui.github.io/umami-ramen/" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-white text-slate-950 hover:bg-slate-200 font-bold py-3.5 rounded-2xl text-sm transition">
+                        Open Live Demo
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h5"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 3: BrightSmile Dental -->
+            <article class="surface surface-hover rounded-3xl overflow-hidden flex flex-col justify-between reveal">
+                <div>
+                    <div class="h-48 bg-gradient-to-br from-[#082f49] via-[#0c4a6e] to-[#0f172a] p-5 flex flex-col justify-between border-b border-white/10 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                            </div>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-400/20 text-sky-300 border border-sky-400/30">Clean Landing Page</span>
+                        </div>
+                        <div class="my-auto">
+                            <div class="text-[11px] text-sky-300 font-semibold uppercase tracking-wider mb-1">Modern Dental Clinic</div>
+                            <h4 class="text-xl font-extrabold tracking-tight text-white">BRIGHTSMILE DENTAL</h4>
+                            <p class="text-xs text-slate-300 mt-1">Treatments · Patient trust · Appointment inquiry</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 sm:p-7">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Basic Tier (€59) Example</span>
+                            <span class="text-xs text-slate-400">Healthcare</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">BrightSmile Dental</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-5">
+                            Clean, trustworthy single-page clinic site built for clarity and fast appointment inquiries—ideal for local clinics and solo professionals launching online quickly.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Fast 1-Page</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Contact Form</span>
+                            <span class="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-slate-300">Mobile-First</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-2">
+                    <a href="https://adrianalmdom24-ui.github.io/brightsmile-dental/" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-white text-slate-950 hover:bg-slate-200 font-bold py-3.5 rounded-2xl text-sm transition">
+                        Open Live Demo
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h5"/></svg>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-indigo-400 font-bold text-xs uppercase tracking-widest">Transparent Fiverr Packages</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">Choose the right build for your business</h2>
+            <p class="text-slate-400 text-sm mt-2">Every package includes clean responsive code, mobile optimization, and free deployment help.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 items-stretch">
+            <!-- Basic -->
+            <div class="surface p-7 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Basic</span>
+                    <div class="text-4xl font-extrabold text-white mt-2">€59</div>
+                    <p class="text-slate-400 text-sm mt-2">Fast, clean landing page to establish trust and capture leads.</p>
+                    <ul class="space-y-3 text-sm text-slate-300 mt-6 pt-6 border-t border-white/10">
+                        <li>✓ Single-page responsive website (up to 5 sections)</li>
+                        <li>✓ Contact form or WhatsApp button</li>
+                        <li>✓ Mobile &amp; speed optimization</li>
+                        <li>✓ 2 revision rounds · 2-day delivery</li>
+                    </ul>
+                </div>
+                <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="mt-8 block text-center py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 font-bold text-sm transition">
+                    Select Basic on Fiverr
+                </a>
+            </div>
+
+            <!-- Standard -->
+            <div class="surface p-7 rounded-3xl flex flex-col justify-between border-indigo-500/50 relative">
+                <span class="absolute -top-3 right-6 bg-indigo-600 text-white text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">Most Popular</span>
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Standard</span>
+                    <div class="text-4xl font-extrabold text-white mt-2">€119</div>
+                    <p class="text-slate-400 text-sm mt-2">Complete business website with interactive sections and custom UI.</p>
+                    <ul class="space-y-3 text-sm text-slate-300 mt-6 pt-6 border-t border-white/10">
+                        <li>✓ Up to 8 custom sections or multi-view layout</li>
+                        <li>✓ Interactive menu, gallery, or booking form</li>
+                        <li>✓ Custom animations &amp; scroll reveal</li>
+                        <li>✓ Basic on-page SEO · 3 revisions</li>
+                    </ul>
+                </div>
+                <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="mt-8 block text-center py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm transition shadow-lg shadow-indigo-600/25">
+                    Select Standard on Fiverr
+                </a>
+            </div>
+
+            <!-- Premium -->
+            <div class="surface p-7 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Premium</span>
+                    <div class="text-4xl font-extrabold text-white mt-2">€199</div>
+                    <p class="text-slate-400 text-sm mt-2">Full conversion engine built to maximize calls and quotes.</p>
+                    <ul class="space-y-3 text-sm text-slate-300 mt-6 pt-6 border-t border-white/10">
+                        <li>✓ Full custom site with interactive tools (calculators/checkers)</li>
+                        <li>✓ WhatsApp + call + callback conversion funnel</li>
+                        <li>✓ Local SEO schema &amp; social preview cards</li>
+                        <li>✓ Priority delivery &amp; deployment setup</li>
+                    </ul>
+                </div>
+                <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="mt-8 block text-center py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 font-bold text-sm transition">
+                    Select Premium on Fiverr
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-14 max-w-6xl mx-auto px-4 sm:px-6 reveal">
+        <div class="surface rounded-3xl p-7 sm:p-10 grid md:grid-cols-3 gap-8">
+            <div>
+                <span class="text-indigo-400 font-extrabold text-sm">01 / BRIEF</span>
+                <h3 class="text-lg font-bold mt-1 mb-2">Send your business details</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Share your logo, services, photos, and preferred style—or let me write clean copy for your niche.</p>
+            </div>
+            <div>
+                <span class="text-indigo-400 font-extrabold text-sm">02 / LIVE PREVIEW</span>
+                <h3 class="text-lg font-bold mt-1 mb-2">Review on a live link</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Within 48 hours you receive a live working link to test on your phone and computer before final delivery.</p>
+            </div>
+            <div>
+                <span class="text-indigo-400 font-extrabold text-sm">03 / LAUNCH</span>
+                <h3 class="text-lg font-bold mt-1 mb-2">Source files &amp; deployment</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">You get clean, documented source files ready for any hosting, plus free setup on GitHub Pages or Netlify.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 text-center px-4 mt-8">
+        <p class="text-sm text-slate-300 font-semibold">Adrian Almirante · Freelance Web Developer</p>
+        <p class="text-xs text-slate-500 mt-2">
+            Available exclusively via <a href="https://www.fiverr.com/adrianalmirante" target="_blank" rel="noopener" class="text-[#1dbf73] hover:underline font-semibold">fiverr.com/adrianalmirante</a> · © 2026
+        </p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
