@@ -3,8 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adrián Almirante | Diseño Web para Negocios Locales en Badajoz</title>
-  <meta name="description" content="Páginas web profesionales para clínicas, talleres, peluquerías y negocios en Badajoz. Pago único desde 59 €, sin cuotas mensuales." />
+  <title>TuWeb Badajoz | Diseño Web para Negocios Locales sin Cuotas Mensuales</title>
+  <meta name="description" content="Páginas web para clínicas, talleres, peluquerías y comercios en Badajoz. Pago único desde 59 €, sin cuotas mensuales y conectadas a tu ficha de Google Maps." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://adrianalmdom24-ui.github.io/" />
+
+  <!-- Open Graph para compartir en WhatsApp y redes -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TuWeb Badajoz | Diseño Web para Negocios Locales" />
+  <meta property="og:description" content="Webs rápidas para negocios de Badajoz desde 59 € pago único, sin cuotas mensuales. Ve el borrador antes de pagar." />
+  <meta property="og:url" content="https://adrianalmdom24-ui.github.io/" />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- Favicon en la pestaña del navegador -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4ED8'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='800' font-size='26'%3ETW%3C/text%3E%3C/svg%3E" />
+
+  <!-- Datos estructurados SEO Local (Badajoz) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "TuWeb Badajoz",
+    "url": "https://adrianalmdom24-ui.github.io/",
+    "areaServed": {
+      "@type": "City",
+      "name": "Badajoz"
+    },
+    "serviceType": "Diseño y desarrollo web para negocios locales",
+    "priceRange": "Desde 59 € (pago único)"
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,9 +53,10 @@
       --accent-soft: #ECFDF5;
       --danger: #DC2626;
       --danger-soft: #FEF2F2;
+      --navy-dark: #0B1938;
       --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.05);
       --shadow-md: 0 10px 28px rgba(17, 24, 39, 0.08);
-      --shadow-lg: 0 18px 42px rgba(17, 24, 39, 0.12);
+      --shadow-lg: 0 18px 42px rgba(17, 24, 39, 0.14);
     }
 
     * {
@@ -45,7 +75,7 @@
       color: var(--text);
       line-height: 1.6;
       overflow-x: hidden;
-      padding-bottom: 84px;
+      padding-bottom: 90px;
     }
 
     /* Barra de progreso superior */
@@ -72,7 +102,7 @@
       position: sticky;
       top: 0;
       z-index: 60;
-      background: rgba(250, 249, 246, 0.92);
+      background: rgba(250, 249, 246, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -92,33 +122,33 @@
       text-decoration: none;
       color: var(--text);
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       letter-spacing: -0.02em;
     }
 
-    .brand-badge {
-      width: 34px;
-      height: 34px;
+    .brand-logo {
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       background: var(--primary);
       color: #fff;
       font-weight: 800;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .brand span {
+    .brand-city {
       color: var(--primary);
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
     }
 
     .nav-links a {
@@ -137,7 +167,7 @@
       .nav-links {
         display: none;
       }
-      .brand span {
+      .brand-city {
         display: none;
       }
     }
@@ -161,17 +191,6 @@
 
     .btn:active {
       transform: scale(0.98);
-    }
-
-    .btn-wa {
-      background-color: var(--accent);
-      color: #fff;
-      box-shadow: 0 6px 18px rgba(5, 150, 105, 0.24);
-    }
-
-    .btn-wa:hover {
-      background-color: var(--accent-hover);
-      transform: translateY(-2px);
     }
 
     .btn-primary {
@@ -224,13 +243,12 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.8vw, 3.3rem);
+      font-size: clamp(2rem, 4.8vw, 3.25rem);
       font-weight: 800;
       line-height: 1.14;
       letter-spacing: -0.03em;
       max-width: 820px;
       margin: 0 auto 18px;
-      color: var(--text);
     }
 
     .hero h1 mark {
@@ -240,7 +258,7 @@
     }
 
     .hero-sub {
-      font-size: clamp(1rem, 2.2vw, 1.15rem);
+      font-size: clamp(1rem, 2.2vw, 1.14rem);
       color: var(--text-muted);
       max-width: 650px;
       margin: 0 auto 28px;
@@ -289,7 +307,6 @@
       padding: 12px 14px;
       font-size: 0.86rem;
       font-weight: 600;
-      color: var(--text);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -302,7 +319,7 @@
       font-weight: 800;
     }
 
-    /* Secciones generales */
+    /* Secciones */
     section.block {
       display: block;
       padding: 60px 0;
@@ -338,7 +355,7 @@
       font-size: 1rem;
     }
 
-    /* Selector rápido de sector */
+    /* Selector por sector */
     .sector-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -418,7 +435,7 @@
       border-radius: 8px;
     }
 
-    /* Simulador Google Maps Móvil: Antes vs Después */
+    /* Comparativa Google Maps */
     .maps-compare {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -439,14 +456,10 @@
       border-radius: 26px;
       padding: 22px;
       box-shadow: var(--shadow-md);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
     }
 
     .phone-frame.after {
       border-color: var(--accent);
-      box-shadow: 0 14px 34px rgba(5, 150, 105, 0.12);
     }
 
     .phone-status {
@@ -528,13 +541,7 @@
       color: var(--text-muted);
     }
 
-    .phone-notes li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    /* Ejemplos / Portafolio */
+    /* Demos */
     .demos-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -555,12 +562,6 @@
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .demo-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-lg);
     }
 
     .demo-img-wrap {
@@ -581,7 +582,7 @@
       position: absolute;
       top: 12px;
       left: 12px;
-      background: rgba(17, 24, 39, 0.82);
+      background: rgba(17, 24, 39, 0.85);
       color: #fff;
       font-size: 0.75rem;
       font-weight: 700;
@@ -612,50 +613,6 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-    }
-
-    /* Pasos */
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    @media (max-width: 820px) {
-      .steps-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .step-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .step-num {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 14px;
-    }
-
-    .step-card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
-    }
-
-    .step-card p {
-      font-size: 0.91rem;
-      color: var(--text-muted);
     }
 
     /* Tarifas */
@@ -802,25 +759,159 @@
       color: var(--text-muted);
     }
 
-    /* CTA Final */
-    .cta-banner {
-      background: var(--surface);
-      border: 2px solid var(--primary);
-      border-radius: 22px;
-      padding: 40px 24px;
-      text-align: center;
-      box-shadow: var(--shadow-md);
+    /* Bloque de captación estilo tarjeta de contacto */
+    .lead-section {
+      background: linear-gradient(160deg, var(--navy-dark) 0%, #13295B 100%);
+      color: #fff;
+      padding: 68px 0;
+      border-top: none;
     }
 
-    .cta-banner h2 {
-      font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+    .lead-top {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 32px;
+    }
+
+    .lead-top h2 {
+      font-size: clamp(1.75rem, 4vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+
+    .lead-top p {
+      color: #CBD5E1;
+      font-size: 1rem;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 18px;
+      padding: 28px 24px;
+      max-width: 560px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .lead-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       margin-bottom: 10px;
     }
 
-    .cta-banner p {
+    .lead-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .lead-card-head h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .lead-card-head span {
+      font-size: 0.84rem;
       color: var(--text-muted);
-      max-width: 560px;
-      margin: 0 auto 22px;
+      font-weight: 600;
+    }
+
+    .lead-sub {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .field-group {
+      margin-bottom: 14px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .field-input,
+    .field-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #CBD5E1;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fff;
+    }
+
+    .field-input:focus,
+    .field-textarea:focus {
+      outline: 2px solid var(--primary);
+      border-color: var(--primary);
+    }
+
+    .extra-toggle {
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .extra-box {
+      display: none;
+      margin-bottom: 16px;
+    }
+
+    .extra-box.open {
+      display: block;
+    }
+
+    .submit-full {
+      width: 100%;
+      min-height: 50px;
+      font-size: 1rem;
+    }
+
+    .lead-foot {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .lead-confirm {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 0.88rem;
+      font-weight: 700;
     }
 
     footer {
@@ -831,11 +922,11 @@
       color: var(--text-muted);
     }
 
-    /* Muñequito Robot Flotante (AlmiranteBot) */
+    /* Muñequito Robot Flotante (TuWebBot) */
     #robot-launcher {
       position: fixed;
-      bottom: 18px;
-      right: 18px;
+      bottom: 16px;
+      right: 16px;
       z-index: 90;
       background: transparent;
       border: none;
@@ -849,38 +940,38 @@
 
     @keyframes robotFloat {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
+      50% { transform: translateY(-5px); }
     }
 
     .robot-bubble {
       background: #111827;
       color: #fff;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 5px 11px;
+      padding: 5px 10px;
       border-radius: 999px;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
       box-shadow: 0 6px 16px rgba(17, 24, 39, 0.22);
       white-space: nowrap;
     }
 
     .robot-arm-wave {
-      transform-origin: 18px 54px;
+      transform-origin: 22px 58px;
       animation: armWave 1.8s ease-in-out infinite;
     }
 
     @keyframes armWave {
       0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(-22deg); }
+      50% { transform: rotate(-20deg); }
     }
 
-    /* Ventana Chat Robot */
+    /* Chat Robot */
     #robot-chat {
       position: fixed;
-      bottom: 112px;
-      right: 18px;
-      width: 350px;
-      max-width: calc(100vw - 36px);
+      bottom: 110px;
+      right: 16px;
+      width: 340px;
+      max-width: calc(100vw - 32px);
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 20px;
@@ -929,7 +1020,7 @@
 
     .chat-messages {
       padding: 14px;
-      max-height: 280px;
+      max-height: 270px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -992,8 +1083,8 @@
   <header>
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <div class="brand-badge">AA</div>
-        Adrián Almirante <span>· Web Badajoz</span>
+        <div class="brand-logo">TW</div>
+        TuWeb <span class="brand-city">Badajoz</span>
       </a>
       <nav class="nav-links">
         <a href="#sector">Tu sector</a>
@@ -1002,8 +1093,8 @@
         <a href="#tarifas">Tarifas</a>
         <a href="#faq">Dudas</a>
       </nav>
-      <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20he%20visto%20tu%20web%20y%20quiero%20informaci%C3%B3n%20para%20mi%20negocio." target="_blank" class="btn btn-wa btn-sm">
-        WhatsApp · 644 19 67 60
+      <a href="#contacto" class="btn btn-primary btn-sm">
+        Dejar mi teléfono
       </a>
     </div>
   </header>
@@ -1014,11 +1105,11 @@
       <div class="container">
         <div class="location-pill">📍 Diseño web para negocios locales en Badajoz</div>
         <h1>Consigue más clientes con tu propia web <mark>sin cuotas mensuales</mark></h1>
-        <p class="hero-sub">Creo páginas web rápidas, pensadas para móvil y conectadas directamente a tu WhatsApp. Pago único <strong>desde 59 €</strong> para clínicas, talleres, peluquerías y comercios de Badajoz.</p>
-        
+        <p class="hero-sub">Creamos páginas web rápidas, adaptadas al móvil y listas para enlazar en Google Maps. Pago único <strong>desde 59 €</strong> para clínicas, talleres, peluquerías y comercios de Badajoz.</p>
+
         <div class="hero-actions">
-          <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20quiero%20ver%20c%C3%B3mo%20quedar%C3%ADa%20el%20borrador%20de%20mi%20web%20sin%20compromiso." target="_blank" class="btn btn-wa">
-            💬 Pedir borrador por WhatsApp
+          <a href="#contacto" class="btn btn-primary">
+            📞 Que me llamen / escriban
           </a>
           <a href="#ejemplos" class="btn btn-outline">
             Ver ejemplos reales
@@ -1026,25 +1117,25 @@
         </div>
 
         <div class="guarantee-pill">
-          🛡️ Garantía cero riesgo: ves el diseño de tu web funcionando antes de pagar nada
+          🛡️ Garantía cero riesgo: ves el borrador de tu web funcionando antes de pagar nada
         </div>
 
         <div class="trust-grid">
           <div class="trust-item"><span>✓</span> Pago único desde 59 €</div>
           <div class="trust-item"><span>✓</span> Sin suscripciones</div>
           <div class="trust-item"><span>✓</span> Lista en 48–72 horas</div>
-          <div class="trust-item"><span>✓</span> Citas directo a WhatsApp</div>
+          <div class="trust-item"><span>✓</span> Enlazada a Google Maps</div>
         </div>
       </div>
     </section>
 
-    <!-- Selector rápido por sector -->
+    <!-- Selector por sector -->
     <section id="sector" class="block">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Adaptada a tu gremio</span>
           <h2>Elige tu sector y mira qué incluirá tu web</h2>
-          <p>Cada negocio necesita convencer de una forma distinta. Pulsa tu actividad para ver el enfoque exacto.</p>
+          <p>Pulsa tu actividad para ver el enfoque pensado para negocios de Badajoz.</p>
         </div>
 
         <div class="sector-box">
@@ -1058,17 +1149,17 @@
           <div class="sector-result" id="sector-result">
             <div class="sector-info">
               <h3 id="sec-title">Web para Clínicas, Dentistas y Fisioterapia en Badajoz</h3>
-              <p id="sec-desc">Deja de depender solo de Doctoralia o plataformas donde enseñan a tu competencia al lado y te cobran todos los meses. Muestra tus tratamientos, equipo y recibe citas directo en tu WhatsApp.</p>
+              <p id="sec-desc">Deja de depender solo de directorios externos donde muestran a tu competencia al lado y te cobran cuotas mensuales. Muestra tus tratamientos, equipo y recibe citas directas.</p>
               <div class="sector-bullets" id="sec-bullets">
-                <span>Cita directa por WhatsApp</span>
+                <span>Cita directa</span>
                 <span>Lista de tratamientos</span>
-                <span>Reseñas reales de Google</span>
-                <span>Sin comisiones por paciente</span>
+                <span>Reseñas de Google</span>
+                <span>Sin cuotas mensuales</span>
               </div>
             </div>
             <div>
-              <a id="sec-wa-btn" href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20tengo%20una%20cl%C3%ADnica%20en%20Badajoz%20y%20me%20interesa%20ver%20c%C3%B3mo%20quedar%C3%ADa%20mi%20web%20desde%2059%20%E2%82%AC." target="_blank" class="btn btn-primary">
-                Pedir ejemplo para mi sector
+              <a id="sec-btn" href="#contacto" class="btn btn-primary" data-selected-sector="Clínica / Fisio / Salud">
+                Pedir propuesta para mi clínica
               </a>
             </div>
           </div>
@@ -1076,17 +1167,16 @@
       </div>
     </section>
 
-    <!-- Simulador Google Maps Móvil -->
+    <!-- Comparativa Google Maps -->
     <section id="comparativa" class="block">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Así te ven en el móvil</span>
           <h2>Tu ficha de Google Maps: Antes vs. Después</h2>
-          <p>Cuando alguien busca tu servicio en Badajoz desde el teléfono, tener el botón «Sitio web» marca la diferencia entre llamarte a ti o irse a otro.</p>
+          <p>Cuando alguien busca tu servicio en Badajoz desde el móvil, tener el botón «Sitio web» genera confianza inmediata.</p>
         </div>
 
         <div class="maps-compare">
-          <!-- Antes -->
           <div class="phone-frame before">
             <div>
               <span class="phone-status">✕ Sin web propia</span>
@@ -1100,14 +1190,13 @@
                 </div>
               </div>
               <ul class="phone-notes">
-                <li>❌ El cliente no ve tus servicios, precios orientativos ni fotos claras.</li>
-                <li>❌ Si usas plataformas externas, le enseñan a 5 competidores tuyos al lado.</li>
-                <li>❌ Pierdes confianza frente a negocios de Badajoz que sí tienen web.</li>
+                <li>❌ El cliente no ve tus servicios, horarios ni trabajos reales antes de decidir.</li>
+                <li>❌ En portales externos muestran a varios competidores tuyos justo al lado.</li>
+                <li>❌ Pierdes visitas frente a negocios locales que sí tienen web enlazada.</li>
               </ul>
             </div>
           </div>
 
-          <!-- Después -->
           <div class="phone-frame after">
             <div>
               <span class="phone-status">✓ Con tu web desde 59 €</span>
@@ -1121,9 +1210,9 @@
                 </div>
               </div>
               <ul class="phone-notes">
-                <li>✅ Entra en tu página, ve tus trabajos reales y te escribe por WhatsApp en 1 clic.</li>
-                <li>✅ 100 % tuya, pago único sin cuotas mensuales ni intermediarios.</li>
-                <li>✅ Enlazada directamente en tu ficha de Google Maps.</li>
+                <li>✅ El cliente entra en tu web, ve tus servicios y te contacta en 1 clic.</li>
+                <li>✅ 100 % tuya: pago único desde 59 €, sin cuotas mensuales.</li>
+                <li>✅ Conectada directamente a tu ficha de Google Maps en Badajoz.</li>
               </ul>
             </div>
           </div>
@@ -1131,94 +1220,66 @@
       </div>
     </section>
 
-    <!-- Portafolio / Ejemplos reales -->
+    <!-- Ejemplos -->
     <section id="ejemplos" class="block">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Portafolio real</span>
           <h2>Ejemplos de webs ya diseñadas</h2>
-          <p>Pulsa «Ver demo» para navegar por cada web real. Adaptamos colores, textos y fotos a tu negocio.</p>
+          <p>Abre cualquier demo para ver cómo funciona y pídenos adaptar ese estilo a tu negocio.</p>
         </div>
 
         <div class="demos-grid">
           <article class="demo-card">
             <div class="demo-img-wrap">
-              <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web clínica dental" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web clínica dental en Badajoz" loading="lazy">
               <span class="demo-tag">Salud y Clínicas</span>
             </div>
             <div class="demo-body">
               <div>
                 <h3>BrightSmile Dental</h3>
-                <p>Diseño limpio que transmite confianza, muestra tratamientos y facilita pedir cita sin pagar comisiones mensuales.</p>
+                <p>Diseño limpio que transmite confianza, muestra tratamientos y facilita pedir cita sin pagar cuotas mensuales.</p>
               </div>
               <div class="demo-actions">
                 <a href="https://adrianalmdom24-ui.github.io/brightsmile-dental/" target="_blank" class="btn btn-outline btn-sm">Ver demo</a>
-                <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20gusta%20el%20estilo%20de%20la%20demo%20de%20Cl%C3%ADnica%20Dental%20para%20mi%20negocio." target="_blank" class="btn btn-wa btn-sm">Quiero una así</a>
+                <a href="#contacto" class="btn btn-primary btn-sm select-plan-link" data-note="Quiero una web estilo Clínica Dental">Quiero una así</a>
               </div>
             </div>
           </article>
 
           <article class="demo-card">
             <div class="demo-img-wrap">
-              <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web fontanería y reformas" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web servicios y reformas en Badajoz" loading="lazy">
               <span class="demo-tag">Servicios y Gremios</span>
             </div>
             <div class="demo-body">
               <div>
                 <h3>RapidFlow Fontanería</h3>
-                <p>Pensada para talleres, fontaneros y reformas: botón de llamada rápida y presupuesto por WhatsApp en segundos.</p>
+                <p>Pensada para talleres, fontaneros y reformas: acceso rápido a contacto, zonas de servicio y presupuestos.</p>
               </div>
               <div class="demo-actions">
                 <a href="https://adrianalmdom24-ui.github.io/rapid-flow-plumbing/" target="_blank" class="btn btn-outline btn-sm">Ver demo</a>
-                <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20gusta%20el%20estilo%20de%20la%20demo%20de%20Servicios/Fontaner%C3%ADa%20para%20mi%20negocio." target="_blank" class="btn btn-wa btn-sm">Quiero una así</a>
+                <a href="#contacto" class="btn btn-primary btn-sm select-plan-link" data-note="Quiero una web estilo Fontanería / Servicios">Quiero una así</a>
               </div>
             </div>
           </article>
 
           <article class="demo-card">
             <div class="demo-img-wrap">
-              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web restaurante y comercio" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Ejemplo web restaurante y comercio en Badajoz" loading="lazy">
               <span class="demo-tag">Hostelería y Locales</span>
             </div>
             <div class="demo-body">
               <div>
                 <h3>Umami Ramen</h3>
-                <p>Carta digital visual, horarios claros, ubicación en mapa y reservas directas desde cualquier móvil.</p>
+                <p>Carta digital visual, horarios claros, ubicación y reservas rápidas desde cualquier teléfono móvil.</p>
               </div>
               <div class="demo-actions">
                 <a href="https://adrianalmdom24-ui.github.io/umami-ramen/" target="_blank" class="btn btn-outline btn-sm">Ver demo</a>
-                <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20gusta%20el%20estilo%20de%20la%20demo%20de%20Restaurante/Comercio%20para%20mi%20negocio." target="_blank" class="btn btn-wa btn-sm">Quiero una así</a>
+                <a href="#contacto" class="btn btn-primary btn-sm select-plan-link" data-note="Quiero una web estilo Restaurante / Comercio">Quiero una así</a>
               </div>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cómo funciona -->
-    <section class="block">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Proceso sin líos</span>
-          <h2>Tu web lista en 3 pasos sencillos</h2>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card">
-            <div class="step-num">1</div>
-            <h3>Me escribes por WhatsApp</h3>
-            <p>Me dices el nombre de tu negocio en Badajoz y qué servicios quieres destacar. Aprovecho tus reseñas y datos de Google Maps.</p>
-          </div>
-          <div class="step-card">
-            <div class="step-num">2</div>
-            <h3>Ves el borrador en 48–72 h</h3>
-            <p>Te paso un enlace privado para que pruebes tu web desde el móvil y me digas qué cambiar antes de pagar un euro.</p>
-          </div>
-          <div class="step-card">
-            <div class="step-num">3</div>
-            <h3>Publicación y conexión</h3>
-            <p>Cuando te encaje al 100 %, la dejamos publicada, enlazada en Google Maps y conectada a tu WhatsApp. Sin cuotas mensuales.</p>
-          </div>
         </div>
       </div>
     </section>
@@ -1229,7 +1290,7 @@
         <div class="section-head">
           <span class="eyebrow">Precios cerrados · Cero riesgo</span>
           <h2>Tarifas claras, pago único desde 59 €</h2>
-          <p>Pagas una única vez cuando veas tu web lista. Sin permanencias ni mantenimiento obligatorio.</p>
+          <p>Pagas una sola vez cuando veas tu borrador listo. Sin cuotas mensuales ni permanencias.</p>
         </div>
 
         <div class="pricing-grid">
@@ -1237,18 +1298,18 @@
             <span class="badge-top">Más elegido</span>
             <div>
               <div class="price-title">Web Esencial</div>
-              <div class="price-sub">Todo lo que necesita un negocio local en Badajoz para captar clientes desde Google.</div>
+              <div class="price-sub">Todo lo que necesita un negocio local en Badajoz para tener web propia.</div>
               <div class="price-value">59 €</div>
               <div class="price-tag">Pago único · Sin cuotas mensuales</div>
               <ul class="price-list">
                 <li>Web completa adaptada 100 % a móvil</li>
                 <li>Servicios, horarios, fotos y mapa</li>
-                <li>Botón directo a WhatsApp y llamada</li>
+                <li>Botón directo de contacto y llamada</li>
                 <li>Lista para enlazar en Google Maps</li>
                 <li>Borrador listo en 48–72 horas</li>
               </ul>
             </div>
-            <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20interesa%20la%20Web%20Esencial%20de%2059%20%E2%82%AC%20(pago%20%C3%BAnico)%20para%20mi%20negocio." target="_blank" class="btn btn-wa" style="width:100%;">
+            <a href="#contacto" class="btn btn-primary select-plan-link" style="width:100%;" data-note="Plan Web Esencial (59 € pago único)">
               Pedir Web Esencial (59 €)
             </a>
           </div>
@@ -1256,7 +1317,7 @@
           <div class="price-card">
             <div>
               <div class="price-title">Web Negocio Pro</div>
-              <div class="price-sub">Para clínicas, talleres o empresas que quieren varias secciones y dominio propio.</div>
+              <div class="price-sub">Para negocios que quieren varias secciones y dominio propio.</div>
               <div class="price-value">119 €</div>
               <div class="price-tag">Pago único · Sin cuotas mensuales</div>
               <ul class="price-list">
@@ -1264,10 +1325,10 @@
                 <li>Galería de trabajos o tratamientos</li>
                 <li>Bloque destacado de reseñas de Google</li>
                 <li>Configuración de dominio propio (.es / .com)</li>
-                <li>Optimización SEO local para Badajoz</li>
+                <li>SEO local optimizado para Badajoz</li>
               </ul>
             </div>
-            <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20interesa%20la%20Web%20Negocio%20Pro%20de%20119%20%E2%82%AC%20(pago%20%C3%BAnico)%20para%20mi%20negocio." target="_blank" class="btn btn-primary" style="width:100%;">
+            <a href="#contacto" class="btn btn-outline select-plan-link" style="width:100%;" data-note="Plan Web Negocio Pro (119 € pago único)">
               Pedir Web Pro (119 €)
             </a>
           </div>
@@ -1279,13 +1340,13 @@
               <div class="price-value">A medida</div>
               <div class="price-tag">Presupuesto cerrado sin compromiso</div>
               <ul class="price-list">
-                <li>Estructura personalizada a tu actividad</li>
-                <li>Catálogo detallado de servicios o productos</li>
-                <li>Modernización de páginas antiguas</li>
-                <li>Atención directa por WhatsApp</li>
+                <li>Estructura adaptada a tu actividad</li>
+                <li>Catálogo detallado de servicios o carta</li>
+                <li>Modernización de webs antiguas</li>
+                <li>Propuesta clara antes de empezar</li>
               </ul>
             </div>
-            <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20me%20gustar%C3%ADa%20pedir%20presupuesto%20para%20una%20web%20a%20medida." target="_blank" class="btn btn-outline" style="width:100%;">
+            <a href="#contacto" class="btn btn-outline select-plan-link" style="width:100%;" data-note="Web a Medida / Presupuesto">
               Consultar presupuesto
             </a>
           </div>
@@ -1304,33 +1365,74 @@
         <div class="faq-wrap">
           <details>
             <summary>¿De verdad no hay cuotas mensuales?</summary>
-            <p>Ninguna. Pagas una única vez por el diseño de tu página (desde 59 €). Si además quieres un dominio propio tipo <em>tunegocio.es</em>, solo abonas su renovación anual directamente a tu nombre (unos 10–12 €/año), sin intermediarios.</p>
+            <p>Ninguna. Pagas una única vez por el diseño de tu página (desde 59 €). Si quieres un dominio propio tipo <em>tunegocio.es</em>, solo abonas su renovación anual directamente a tu nombre, sin cuotas mensuales de mantenimiento.</p>
           </details>
           <details>
             <summary>¿Cuándo tengo que pagar?</summary>
-            <p>Primero preparo un borrador real de tu web para que lo veas funcionando en tu móvil. Solo pagas si te gusta el resultado y quieres publicarla.</p>
+            <p>Primero preparamos un borrador real de tu web para que lo veas funcionando en tu móvil. Solo pagas si te gusta el resultado.</p>
           </details>
           <details>
             <summary>¿Qué pasa si no tengo fotos profesionales ni textos escritos?</summary>
-            <p>Me encargo de redactar los textos comerciales para tu sector y aprovecho las fotos reales de tu ficha de Google Maps o las que me pases por WhatsApp.</p>
+            <p>Redactamos los textos comerciales para tu sector y aprovechamos las fotos de tu ficha de Google Maps o las que nos indiques.</p>
           </details>
           <details>
-            <summary>¿Cómo pongo la web en mi ficha de Google Maps?</summary>
-            <p>Te entrego el enlace listo y te indico paso a paso dónde pegarlo en tu perfil de Google Business para que aparezca el botón «Sitio web» junto a «Llamar».</p>
+            <summary>¿Cómo se enlaza la web en Google Maps?</summary>
+            <p>Te entregamos el enlace listo y te indicamos paso a paso dónde ponerlo en tu ficha de Google Business para que aparezca el botón «Sitio web».</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- CTA Final -->
-    <section class="block">
+    <!-- Bloque de captación tipo tarjeta de contacto -->
+    <section id="contacto" class="lead-section">
       <div class="container">
-        <div class="cta-banner">
-          <h2>¿Vemos cómo quedaría la web de tu negocio en Badajoz?</h2>
-          <p>Escríbeme por WhatsApp sin compromiso. Te respondo hoy mismo y preparamos tu propuesta desde 59 € pago único.</p>
-          <a href="https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20he%20visto%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20ver%20c%C3%B3mo%20quedar%C3%ADa%20mi%20web." target="_blank" class="btn btn-wa">
-            💬 Hablar por WhatsApp (644 19 67 60)
-          </a>
+        <div class="lead-top">
+          <h2>Tu web en Badajoz puede empezar aquí.</h2>
+          <p>Déjanos tu teléfono y te contactamos para enseñarte cómo quedaría tu web (pago único desde 59 €, sin cuotas mensuales).</p>
+        </div>
+
+        <div class="lead-card">
+          <div class="lead-card-head">
+            <div class="lead-avatar">TW</div>
+            <div>
+              <h3>TuWeb Badajoz</h3>
+              <span>Diseño web local · Sin cuotas mensuales</span>
+            </div>
+          </div>
+          <p class="lead-sub">Déjanos tu teléfono y buscamos un hueco rápido para comentarte tu propuesta.</p>
+
+          <!-- Sustituye TU_ACCESS_KEY por tu clave gratuita de web3forms.com si quieres recibir avisos por email -->
+          <form id="lead-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="TU_ACCESS_KEY">
+            <input type="hidden" name="subject" value="Nueva solicitud de web - TuWeb Badajoz">
+
+            <div class="field-group">
+              <label class="field-label" for="client-phone">Tu teléfono</label>
+              <input class="field-input" id="client-phone" name="telefono" type="tel" placeholder="Ej. 612 34 56 78" required>
+            </div>
+
+            <button type="button" class="extra-toggle" id="toggle-details">
+              ▸ Añadir detalles (opcional)
+            </button>
+
+            <div class="extra-box" id="extra-box">
+              <label class="field-label" for="client-details">Nombre de tu negocio y qué necesitas</label>
+              <textarea class="field-textarea" id="client-details" name="detalles" rows="3" placeholder="Ej. Clínica o taller en Badajoz, me interesa la opción desde 59 €..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-full">
+              Pedir propuesta sin compromiso
+            </button>
+          </form>
+
+          <div class="lead-confirm" id="lead-confirm">
+            ✓ Solicitud registrada. Nos pondremos en contacto contigo en el teléfono indicado lo antes posible.
+          </div>
+
+          <div class="lead-foot">
+            <span>✓ Respondemos en un día hábil.</span>
+            <span>TuWeb Badajoz solo utiliza tu teléfono para responder a tu solicitud de información.</span>
+          </div>
         </div>
       </div>
     </section>
@@ -1338,60 +1440,48 @@
 
   <footer>
     <div class="container">
-      <p>© 2026 Adrián Almirante · Diseño Web para Negocios Locales en Badajoz · WhatsApp: 644 19 67 60</p>
+      <p>© 2026 TuWeb Badajoz · Diseño Web para Negocios Locales en Badajoz · Pago único desde 59 € sin cuotas mensuales</p>
     </div>
   </footer>
 
-  <!-- Muñequito Robot Flotante (AlmiranteBot) -->
-  <button id="robot-launcher" aria-label="Abrir asistente virtual AlmiranteBot">
+  <!-- Muñequito Robot Flotante (TuWebBot) -->
+  <button id="robot-launcher" aria-label="Abrir asistente virtual TuWebBot">
     <span class="robot-bubble" id="robot-bubble">¿Dudas? Pregúntame 🤖</span>
     <svg width="74" height="84" viewBox="0 0 90 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- Antena -->
       <line x1="45" y1="6" x2="45" y2="18" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
       <circle cx="45" cy="5" r="4.5" fill="#10B981"/>
-      <!-- Orejas -->
       <rect x="14" y="27" width="6" height="14" rx="3" fill="#1D4ED8"/>
       <rect x="70" y="27" width="6" height="14" rx="3" fill="#1D4ED8"/>
-      <!-- Cabeza -->
       <rect x="20" y="18" width="50" height="32" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
-      <!-- Pantalla cara -->
       <rect x="26" y="24" width="38" height="20" rx="8" fill="#0F172A"/>
-      <!-- Ojos LED -->
       <circle cx="37" cy="33" r="3.5" fill="#38BDF8"/>
       <circle cx="53" cy="33" r="3.5" fill="#38BDF8"/>
-      <!-- Sonrisa -->
       <path d="M40 39C42 41.5 48 41.5 50 39" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
-      <!-- Cuello -->
       <rect x="40" y="50" width="10" height="5" fill="#64748B"/>
-      <!-- Brazo izquierdo saludando -->
       <g class="robot-arm-wave">
         <path d="M22 58C12 52 8 44 11 38" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
         <circle cx="11" cy="37" r="4" fill="#1D4ED8"/>
       </g>
-      <!-- Brazo derecho -->
       <path d="M68 58C76 62 78 70 74 75" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
       <circle cx="74" cy="76" r="4" fill="#1D4ED8"/>
-      <!-- Cuerpo -->
       <rect x="24" y="54" width="42" height="28" rx="12" fill="#1D4ED8" stroke="#1E293B" stroke-width="3"/>
-      <!-- Pecho detalle -->
       <rect x="33" y="61" width="24" height="12" rx="5" fill="#EFF6FF"/>
       <circle cx="40" cy="67" r="2.2" fill="#10B981"/>
       <circle cx="45" cy="67" r="2.2" fill="#1D4ED8"/>
       <circle cx="50" cy="67" r="2.2" fill="#F59E0B"/>
-      <!-- Piernitas -->
       <rect x="33" y="82" width="8" height="10" rx="4" fill="#1E293B"/>
       <rect x="49" y="82" width="8" height="10" rx="4" fill="#1E293B"/>
     </svg>
   </button>
 
-  <!-- Ventana Chat AlmiranteBot -->
-  <div id="robot-chat" role="dialog" aria-label="Chat con AlmiranteBot">
+  <!-- Chat TuWebBot -->
+  <div id="robot-chat" role="dialog" aria-label="Chat con TuWebBot">
     <div class="chat-head">
       <div class="chat-head-info">
         <span class="chat-status-dot"></span>
         <div>
-          <strong style="font-size:0.92rem; display:block;">AlmiranteBot</strong>
-          <span style="font-size:0.74rem; color:#9CA3AF;">Asistente de Adrián · Badajoz</span>
+          <strong style="font-size:0.92rem; display:block;">TuWebBot</strong>
+          <span style="font-size:0.74rem; color:#9CA3AF;">Asistente · TuWeb Badajoz</span>
         </div>
       </div>
       <button class="chat-close" id="chat-close" aria-label="Cerrar chat">×</button>
@@ -1399,20 +1489,20 @@
 
     <div class="chat-messages" id="chat-messages">
       <div class="msg bot">
-        ¡Hola! Soy <strong>AlmiranteBot</strong> 🤖. Te ayudo a resolver dudas rápidas sobre tu web en Badajoz (pago único desde 59 €, sin cuotas mensuales). ¿Qué quieres saber?
+        ¡Hola! Soy <strong>TuWebBot</strong> 🤖. Resuelvo dudas rápidas sobre webs para negocios en Badajoz (pago único desde 59 €, sin cuotas mensuales). ¿Qué necesitas?
       </div>
     </div>
 
     <div class="chat-quick">
-      <button class="quick-btn" data-q="precio">💰 Precios y cuotas</button>
-      <button class="quick-btn" data-q="garantia">🛡️ ¿Cuándo pago?</button>
-      <button class="quick-btn" data-q="plazo">⏱️ Plazo de entrega</button>
-      <button class="quick-btn" data-q="wa">💬 Hablar con Adrián</button>
+      <button class="quick-btn" data-q="precio">💰 Precios</button>
+      <button class="quick-btn" data-q="garantia">🛡️ Pago y borrador</button>
+      <button class="quick-btn" data-q="plazo">⏱️ Plazo</button>
+      <button class="quick-btn" data-q="contacto">📞 Dejar teléfono</button>
     </div>
   </div>
 
   <script>
-    // 1. Barra de progreso superior
+    // Barra de progreso superior
     window.addEventListener('scroll', () => {
       const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
       const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
@@ -1420,48 +1510,97 @@
       document.getElementById('scroll-progress').style.width = percent + '%';
     });
 
-    // 2. Selector rápido por sector
+    // Selector por sector
     const sectoresData = {
       salud: {
         title: "Web para Clínicas, Dentistas y Fisioterapia en Badajoz",
-        desc: "Deja de depender solo de Doctoralia o plataformas donde enseñan a tu competencia al lado y te cobran todos los meses. Muestra tus tratamientos, equipo y recibe citas directo en tu WhatsApp.",
-        bullets: ["Cita directa por WhatsApp", "Lista de tratamientos", "Reseñas reales de Google", "Sin comisiones por paciente"],
-        wa: "Hola Adrián, tengo una clínica/centro de salud en Badajoz y me interesa ver cómo quedaría mi web desde 59 €."
+        desc: "Deja de depender solo de directorios externos donde muestran a tu competencia al lado y te cobran cuotas mensuales. Muestra tus tratamientos, equipo y recibe citas directas.",
+        bullets: ["Cita directa", "Lista de tratamientos", "Reseñas de Google", "Sin cuotas mensuales"],
+        cta: "Pedir propuesta para mi clínica",
+        note: "Sector Salud / Clínica en Badajoz"
       },
       taller: {
         title: "Web para Talleres, Fontaneros y Reformas en Badajoz",
-        desc: "Cuando alguien tiene una avería o busca presupuesto, llama al primero que le da confianza. Tu web incluye botón directo de llamada y WhatsApp para que te envíen foto del problema al momento.",
-        bullets: ["Botón de llamada en 1 clic", "Presupuestos por WhatsApp", "Fotos de trabajos reales", "Enlazada a Google Maps"],
-        wa: "Hola Adrián, tengo un taller/empresa de servicios en Badajoz y me interesa ver cómo quedaría mi web desde 59 €."
+        desc: "Cuando alguien busca servicio o presupuesto en Badajoz, confía más en quien muestra trabajos claros y acceso rápido. Ideal para talleres, fontanería y reformas.",
+        bullets: ["Contacto rápido", "Presupuestos", "Fotos de trabajos", "Enlazada a Google Maps"],
+        cta: "Pedir propuesta para mi taller / gremio",
+        note: "Sector Taller / Servicios / Gremios en Badajoz"
       },
       estetica: {
         title: "Web para Peluquerías y Centros de Estética en Badajoz",
-        desc: "Evita pagar suscripciones caras en apps de reservas donde compites por precio con otros salones. Muestra tus servicios, galería de resultados y recibe citas cómodamente por WhatsApp.",
-        bullets: ["Carta de servicios y tarifas", "Galería de resultados", "Reserva rápida por WhatsApp", "Pago único sin cuotas"],
-        wa: "Hola Adrián, tengo una peluquería/centro de estética en Badajoz y me interesa ver cómo quedaría mi web desde 59 €."
+        desc: "Evita suscripciones caras donde compites al lado de otros salones. Muestra tus servicios, resultados y facilita reservas sin cuotas mensuales.",
+        bullets: ["Servicios y tarifas", "Galería de resultados", "Reservas ágiles", "Pago único desde 59 €"],
+        cta: "Pedir propuesta para mi salón",
+        note: "Sector Peluquería / Estética en Badajoz"
       },
       hosteleria: {
         title: "Web para Restaurantes y Comercios en Badajoz",
-        desc: "Haz que te encuentren fácilmente cuando busquen dónde comer o comprar en Badajoz. Carta digital rápida desde el móvil, horarios actualizados y botón directo de ubicación y reservas.",
-        bullets: ["Carta / Catálogo en móvil", "Cómo llegar en 1 toque", "Reservas por WhatsApp", "Sin cuotas mensuales"],
-        wa: "Hola Adrián, tengo un restaurante/comercio en Badajoz y me interesa ver cómo quedaría mi web desde 59 €."
+        desc: "Haz que te encuentren fácilmente cuando busquen dónde comer o comprar en Badajoz. Carta o catálogo claro, horarios y ubicación a un toque.",
+        bullets: ["Carta o catálogo", "Ubicación y horarios", "Reservas rápidas", "Sin cuotas mensuales"],
+        cta: "Pedir propuesta para mi local",
+        note: "Sector Restaurante / Comercio en Badajoz"
       }
     };
+
+    const detailsTextarea = document.getElementById('client-details');
+    const extraBox = document.getElementById('extra-box');
 
     document.querySelectorAll('.sector-tab').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.sector-tab').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        const key = btn.getAttribute('data-sector');
-        const data = sectoresData[key];
+        const data = sectoresData[btn.getAttribute('data-sector')];
         document.getElementById('sec-title').textContent = data.title;
         document.getElementById('sec-desc').textContent = data.desc;
         document.getElementById('sec-bullets').innerHTML = data.bullets.map(b => `<span>${b}</span>`).join('');
-        document.getElementById('sec-wa-btn').href = `https://wa.me/34644196760?text=${encodeURIComponent(data.wa)}`;
+        const ctaBtn = document.getElementById('sec-btn');
+        ctaBtn.textContent = data.cta;
+        ctaBtn.setAttribute('data-note', data.note);
       });
     });
 
-    // 3. Interacción AlmiranteBot
+    // Rellenar automáticamente el campo opcional al pulsar "Quiero una así" o elegir tarifa
+    document.querySelectorAll('[data-note]').forEach(el => {
+      el.addEventListener('click', () => {
+        const note = el.getAttribute('data-note');
+        extraBox.classList.add('open');
+        detailsTextarea.value = note;
+      });
+    });
+
+    // Desplegable opcional en formulario
+    document.getElementById('toggle-details').addEventListener('click', () => {
+      extraBox.classList.toggle('open');
+    });
+
+    // Envío formulario
+    const leadForm = document.getElementById('lead-form');
+    const leadConfirm = document.getElementById('lead-confirm');
+    leadForm.addEventListener('submit', async (e) => {
+      const accessKey = leadForm.querySelector('input[name="access_key"]').value;
+      if (accessKey === 'TU_ACCESS_KEY') {
+        e.preventDefault();
+        leadConfirm.style.display = 'block';
+        leadConfirm.textContent = '✓ Teléfono anotado en la vista previa. Recuerda poner tu access_key de Web3Forms para recibir avisos reales por correo.';
+        return;
+      }
+      e.preventDefault();
+      try {
+        const res = await fetch(leadForm.action, {
+          method: 'POST',
+          body: new FormData(leadForm)
+        });
+        if (res.ok) {
+          leadForm.reset();
+          leadConfirm.style.display = 'block';
+        }
+      } catch (err) {
+        leadConfirm.style.display = 'block';
+        leadConfirm.textContent = 'No se pudo enviar en este momento. Inténtalo de nuevo en unos segundos.';
+      }
+    });
+
+    // TuWebBot
     const launcher = document.getElementById('robot-launcher');
     const chat = document.getElementById('robot-chat');
     const closeBtn = document.getElementById('chat-close');
@@ -1478,27 +1617,26 @@
 
     const respuestasBot = {
       precio: {
-        user: "💰 Precios y cuotas",
-        bot: "La <strong>Web Esencial cuesta 59 € (pago único)</strong> y la <strong>Web Pro 119 € (pago único)</strong>. No pagas ni un euro de cuota mensual ni mantenimiento."
+        user: "💰 Precios",
+        bot: "La <strong>Web Esencial cuesta 59 € (pago único)</strong> y la <strong>Web Negocio Pro 119 € (pago único)</strong>. Cero cuotas mensuales."
       },
       garantia: {
-        user: "🛡️ ¿Cuándo pago?",
-        bot: "<strong>No pagas nada por adelantado.</strong> Primero Adrián prepara el borrador de tu web para que la veas en tu móvil; solo pagas si te gusta y quieres publicarla."
+        user: "🛡️ Pago y borrador",
+        bot: "Primero ves el <strong>borrador de tu web funcionando</strong> antes de pagar nada. Solo pagas si te gusta."
       },
       plazo: {
-        user: "⏱️ Plazo de entrega",
-        bot: "En <strong>48 a 72 horas</strong> tienes tu borrador funcionando listo para revisarlo y conectarlo a tu ficha de Google Maps y WhatsApp."
+        user: "⏱️ Plazo",
+        bot: "En <strong>48 a 72 horas</strong> tienes listo el borrador para revisarlo y enlazarlo a tu ficha de Google Maps."
       },
-      wa: {
-        user: "💬 Hablar con Adrián",
-        bot: "¡Genial! Pulsa aquí para abrir chat directo con Adrián en WhatsApp: <br><br><a href='https://wa.me/34644196760?text=Hola%20Adri%C3%A1n%2C%20vengo%20de%20hablar%20con%20AlmiranteBot%20y%20quiero%20informaci%C3%B3n%20para%20mi%20web.' target='_blank' style='display:inline-block;background:#059669;color:#fff;padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700;'>Abrir WhatsApp (644 19 67 60)</a>"
+      contacto: {
+        user: "📞 Dejar teléfono",
+        bot: "Baja al bloque azul o pulsa aquí para ir directo a dejar tu teléfono: <br><br><a href='#contacto' onclick='document.getElementById(\"robot-chat\").classList.remove(\"open\")' style='display:inline-block;background:#1D4ED8;color:#fff;padding:8px 14px;border-radius:10px;text-decoration:none;font-weight:700;'>Ir al formulario</a>"
       }
     };
 
     document.querySelectorAll('.quick-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        const key = btn.getAttribute('data-q');
-        const item = respuestasBot[key];
+        const item = respuestasBot[btn.getAttribute('data-q')];
         const uDiv = document.createElement('div');
         uDiv.className = 'msg user';
         uDiv.textContent = item.user;
